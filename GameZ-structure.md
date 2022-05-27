@@ -28,7 +28,7 @@ struct MeshInfo {
 }
 ```
 
-All the values of m1\gamez.zbd from Recoil. Named assuming same count and pointer order in MW3 and Recoil.
+All the values of `m1\gamez.zbd` from Recoil. Named assuming same count and pointer order in MW3 and Recoil.
 >The most important piece of information is the polygon count. If this is zero (0), then the vertex count, normal count, and morph count will all be zero
 
 This also holds true.
