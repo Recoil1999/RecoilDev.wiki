@@ -26,6 +26,9 @@ struct MeshInfo {
 ```
 
 All the values of m1\gamez.zbd from Recoil. Named assuming same count and pointer order in MW3 and Recoil.
-_The most important piece of information is the polygon count. If this is zero (0), then the vertex count, normal count, and morph count will all be zero_
-This also holds true
-Also, the switched morph_count and morphs_ptr order (or light_count, lights_ptr) is also present: `(8, 12, 0, 0, 1) (25137632, 25139824, 0, 25137984, 0)`
+>The most important piece of information is the polygon count. If this is zero (0), then the vertex count, normal count, and morph count will all be zero
+
+This also holds true.
+Also, the switched morph_count and morphs_ptr order (or light_count, lights_ptr) is also present:
+
+`(8, 12, 0, 0, 1) (25137632, 25139824, 0, 25137984, 0)`
