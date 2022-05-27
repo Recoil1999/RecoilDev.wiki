@@ -35,3 +35,6 @@ This also holds true.
 Also, the switched `morph_count` and `morphs_ptr` order (or `light_count`, `lights_ptr`) is present as well:
 
 `(8, 12, 0, 0, 1) (25137632, 25139824, 0, 25137984, 0)`
+
+### PolygonInfo
+`PolygonInfo` starts at `BAD4C` and is `1C` bytes long. (`m1\gamez.zbd`)
