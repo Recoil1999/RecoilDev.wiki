@@ -1,4 +1,4 @@
-`struct MeshInfo {
+```struct MeshInfo {
     unk00: u32, // always 0 or 1 (bool)
     unk04: u32, // either 0, 2 or 3
     parent_count: u32, // 1 - 30
@@ -21,7 +21,7 @@
     unk76: f32, // -197.8252.. to 4224.0
     unk80: f32, // 8.131516293641283e-20, 0.00551.. to 3677.1718..
     MeshOffset: u32
-}`
+}```
 
 All the values of m1\gamez.zbd from Recoil. Named assuming same count and pointer order in MW3 and Recoil.
 _The most important piece of information is the polygon count. If this is zero (0), then the vertex count, normal count, and morph count will all be zero_
