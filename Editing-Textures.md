@@ -7,8 +7,10 @@ __Limitations/requirements__
 Results: No matter the settings, only `rtexture4.zbd` is used. `(tested by maki)`
 ```
 modified the cemwall5.png in all 6 texture files. 
-I made sure to use colours from the already existing colour palette for T2 - T6, and then used rezbd.exe to repack them all. 
-After that, I started up the game both in 3DFX and DirectX mode and tested the first level with varying graphic settings to see which files were used.
+I made sure to use colours from the already existing colour palette for T2 - T6, 
+and then used rezbd.exe to repack them all. 
+After that, I started up the game both in 3DFX and DirectX mode
+and tested the first level with varying graphic settings to see which files were used.
 ```
 
 
