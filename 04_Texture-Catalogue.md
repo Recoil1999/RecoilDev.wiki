@@ -4,14 +4,13 @@ Manual touchups will be required even with AI processed textures, to minimise th
 
 [All texture.xlsx](https://github.com/Recoil1999/RecoilDev/files/8859462/All.texture.xlsx)
 * Remaining work in the catalogue `All texture.xlsx`; Unique and RepeatsOrganized similar to `rtexture4_Catalouge.xlsx`
-* Format24bppRgb | 137224 | Specifies that the format is 24 bits per pixel; 8 bits each are used for the red, green, and blue components.
 * <html>
 <body>
 <!--StartFragment-->
 
-Format32bppArgb | 2498570 | Specifies that the format is 32 bits per pixel; 8 bits each are used for the alpha, red, green, and blue components
+Format24bppRgb | 137224 | Specifies that the format is 24 bits per pixel; 8 bits each are used for the red, green, and blue components.
 -- | -- | --
-
+Format32bppArgb | 2498570 | Specifies that the format is 32 bits per pixel; 8 bits each are used for the alpha, red, green, and blue components.
 
 <!--EndFragment-->
 </body>
