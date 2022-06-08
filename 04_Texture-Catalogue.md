@@ -30,7 +30,7 @@ Manual touchups will be required even with AI processed textures, to minimise th
 
 
 
-#### Get texture height and width to excel
+#### Get texture info to excel
 
 A simple Powershell script will give you that info quickly, and then you can copy/paste it into Excel and format it as needed.
 
@@ -60,7 +60,7 @@ process{
 end{}
 }
 dir C:\test\*.png | Get-Image
-dir C:\test\*.png -Recurse | Get-Image  | select filename, Width, Height | ft -auto
+dir C:\test\*.png -Recurse | Get-Image  | select filename, Width, Height,     PixelFormat | ft -auto
 ```
 `C:\test\*.png`
 In the last two lines, replace ^ with the top level folder containing your .png files.
