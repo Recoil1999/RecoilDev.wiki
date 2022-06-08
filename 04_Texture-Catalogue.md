@@ -4,7 +4,8 @@ Manual touchups will be required even with AI processed textures, to minimise th
 
 [All texture.xlsx](https://github.com/Recoil1999/RecoilDev/files/8859462/All.texture.xlsx)
 * Remaining work in the catalogue `All texture.xlsx`; Unique and RepeatsOrganized similar to `rtexture4_Catalouge.xlsx`
-*  <html>
+* [PixelFormat Enum](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.imaging.pixelformat?view=dotnet-plat-ext-6.0) 
+<html>
 <body>
 <!--StartFragment-->
 
