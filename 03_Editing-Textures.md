@@ -17,7 +17,7 @@ and tested the first level with varying graphic settings to see which files were
 AI upscaling approaches are being experimented with to ease the processing of these textures where practical. Some tools in use include:
 * ESRGAN (+ its various models)
 * Waifu2x
-* GameWorks: Materials & Textures Nvidia
+* GameWorks: Materials & Textures Nvidia [Nvidia NGX] (Seems to only work on `RTX 20XX Graphics Card`)
 * A.I. Gigapixel
 
 Training our own model specifically for recoil textures is also an option.
