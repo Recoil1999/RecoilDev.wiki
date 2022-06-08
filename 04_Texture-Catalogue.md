@@ -2,6 +2,8 @@
 In recoil, texture repeats are found across all levels. Not just that, the repeating texture's sizes vary from mission to mission, even in the same `*texture*.zbd` across various `m*` folders.
 Manual touchups will be required even with AI processed textures, to minimise the amount of redundant work needed.
 
+[All texture.xlsx](https://github.com/Recoil1999/RecoilDev/files/8859462/All.texture.xlsx)
+
 [rtexture4_Catalouge.xlsx](https://github.com/Recoil1999/RecoilDev/files/8830126/rtexture4_Catalouge.xlsx)
 
 ^ the above file is divided into the following workbooks 
@@ -11,6 +13,7 @@ Manual touchups will be required even with AI processed textures, to minimise th
 * CrossCheck
 * RepeatsRaw
 
+* Remaining work in the catalogue `All texture.xlsx` Unique and RepeatsOrganized similar to `rtexture4_Catalouge.xlsx`
 
 
 #### Get texture height and width to excel
