@@ -30,7 +30,7 @@ Manual touchups will be required even with AI processed textures, to minimise th
 
 
 
-#### Get texture info to excel
+## Get texture info to excel
 
 A simple Powershell script will give you that info quickly, and then you can copy/paste it into Excel and format it as needed.
 
