@@ -1,4 +1,4 @@
-# Introduction
+### Introduction
 Before its retail or even OEM release, Recoil has had demo releases shipped with various magazine cover discs or similar. There have been a number of different demos released leading up to the full release, created during various points of the development of the game. Information on these releases for archival purposes will be collected here.
 
 Comparison Overview
