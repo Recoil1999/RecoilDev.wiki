@@ -3,8 +3,8 @@ Before its retail or even OEM release, Recoil has had demo releases shipped with
 
 ## Comparison Overview
 
-    Summary of key differences and similarities between the demos.
-    Purpose of direct comparisons.
+Summary of key differences and similarities between the demos.
+Purpose of direct comparisons.
 
 | Aspect | Demo 1 | Demo 2 | Demo 3 | Demo 4 | Demo 5 |
 | --- | --- | --- | --- | --- | --- |
