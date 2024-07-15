@@ -17,7 +17,6 @@ Purpose of direct comparisons.
 <details>
   <summary>Click here to view a detailed comparison of all files</summary>
 
-  ### General Information Comparison
   | Aspect | Demo 1 | Demo 2 | Demo 3 | Demo 4 | Demo 5 |
   | --- | --- | --- | --- | --- | --- |
   | Recoil `EXE`<br>File Version | 1.0.0.1 | 1.0.0.1 | 0.7.0.0 | 1.0.0.1 | 1.0.1.9 |
