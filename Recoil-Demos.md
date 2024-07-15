@@ -16,6 +16,7 @@ Purpose of direct comparisons.
 ### File Details Comparison
 <details>
   <summary>Click here to view a detailed comparison of all files</summary>
+
   ### General Information Comparison
   | Aspect | Demo 1 | Demo 2 | Demo 3 | Demo 4 | Demo 5 |
   | --- | --- | --- | --- | --- | --- |
